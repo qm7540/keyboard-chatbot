@@ -1,0 +1,10 @@
+numpy>=1.24
+scikit-learn>=1.3
+nltk>=3.8
+
+# only needed for evaluate_intents.py
+matplotlib>=3.7
+seaborn>=0.12
+
+# tests
+pytest>=7
